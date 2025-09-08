@@ -1,0 +1,1 @@
+print("подкючаю salary.py")
