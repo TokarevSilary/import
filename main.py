@@ -1,9 +1,10 @@
 from datetime import datetime
 
-from application.salary import salary_month
-from application.db.people import people_date_d
 import asyncio
 from aalink import Link
+
+from application.salary import salary_month
+from application.db.people import people_date_d
 
 async def run_beat():
     loop = asyncio.get_event_loop()
